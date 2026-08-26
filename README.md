@@ -1,6 +1,6 @@
-# 🏍️ Two Wheeler Sales Analysis — Excel Project
+#  Two Wheeler Sales Analysis — Excel Project
 
-## 📊 Project Overview
+##  Project Overview
 
 **Two Wheeler Sales Analysis** is an **Excel-based data analytics project** focused on understanding customer demographics and identifying patterns in two-wheeler purchasing behavior.
 
@@ -10,7 +10,7 @@ The analysis explores how factors such as **gender, income, age, education, mari
 
 ---
 
-## 🎯 Project Objectives
+##  Project Objectives
 
 * Analyze customer demographics and purchasing behavior.
 * Understand the relationship between customer income and bike purchases.
@@ -23,7 +23,7 @@ The analysis explores how factors such as **gender, income, age, education, mari
 
 ---
 
-## 🛠️ Tools & Technologies
+##  Tools & Technologies
 
 | Tool                | Purpose                              |
 | ------------------- | ------------------------------------ |
@@ -35,7 +35,7 @@ The analysis explores how factors such as **gender, income, age, education, mari
 
 ---
 
-# 📁 Project Structure
+#  Project Structure
 
 The Excel workbook `Two_Wheeler_Sales_Project.xlsx` contains three main sheets:
 
@@ -53,7 +53,7 @@ Contains the interactive Bike Sales Dashboard with Slicers and charts.
 
 ---
 
-# 📂 Dataset Information
+#  Dataset Information
 
 The dataset contains **1,026 customer records** with **14 attributes** related to customer demographics and bike purchasing behavior.
 
@@ -78,7 +78,7 @@ The dataset contains **1,026 customer records** with **14 attributes** related t
 
 ---
 
-# 📸 1. Customer Dataset
+#  1. Customer Dataset
 
 The `bike_buyers` sheet contains the raw customer data used for the analysis.
 
@@ -87,7 +87,7 @@ It includes demographic information such as **marital status, gender, income, ed
 <img width="1917" height="1020" alt="Screenshot 2026-08-26 160246" src="https://github.com/user-attachments/assets/119f809f-93e8-4663-8caa-a6113a9185f8" />
 
 
-### 🔎 What this sheet provides
+###  What this sheet provides
 
 * Customer-level information
 * Demographic attributes
@@ -98,7 +98,7 @@ It includes demographic information such as **marital status, gender, income, ed
 
 ---
 
-# 📊 2. Pivot Table Analysis
+#  2. Pivot Table Analysis
 
 Pivot Tables were created to summarize the dataset and identify important purchasing patterns.
 
@@ -111,7 +111,7 @@ The project includes analysis of:
 <img width="1917" height="1017" alt="Screenshot 2026-08-26 160146" src="https://github.com/user-attachments/assets/6e15769a-3c3f-4820-b49d-e2c1dd805042" />
 
 
-## 📌 Pivot Table 1 — Average Income
+##  Pivot Table 1 — Average Income
 
 The first Pivot Table compares the **average income of customers who purchased a bike with those who did not**, separated by gender.
 
@@ -129,7 +129,7 @@ This indicates that **income alone does not determine whether a customer purchas
 
 ---
 
-# 🚲 Pivot Table 2 — Commute Distance
+#  Pivot Table 2 — Commute Distance
 
 The second Pivot Table analyzes bike purchases based on the customer's commute distance.
 
@@ -150,7 +150,7 @@ This suggests that shorter commuting distances may be associated with higher bik
 
 ---
 
-# 👥 Pivot Table 3 — Age Brackets
+#  Pivot Table 3 — Age Brackets
 
 The third Pivot Table analyzes purchases across different customer age groups.
 
@@ -169,7 +169,7 @@ The **Adolescent** group has the highest purchase proportion, with **4 out of 5 
 
 ---
 
-# 📈 3. Interactive Excel Dashboard
+#  3. Interactive Excel Dashboard
 
 The `Dashboards` sheet provides an interactive **Bike Sales Dashboard**.
 
@@ -180,7 +180,7 @@ The dashboard uses **Slicers, Pivot Tables, and Charts** to make the analysis ea
 
 ---
 
-## 🎛️ Interactive Slicers
+##  Interactive Slicers
 
 The dashboard includes slicers for:
 
@@ -194,7 +194,7 @@ For example, users can select a particular region or education level and analyze
 
 ---
 
-# 📊 Dashboard Visualizations
+#  Dashboard Visualizations
 
 ## 1. Average Income Per Purchase
 
@@ -244,9 +244,9 @@ This visualization helps identify which age groups show stronger bike purchasing
 
 ---
 
-# 🔍 Key Business Insights
+#  Key Business Insights
 
-### 💰 1. Income vs. Bike Purchase
+###  1. Income vs. Bike Purchase
 
 The average income of customers who did not purchase a bike is **₹80,000**, compared with **₹71,053** for customers who purchased a bike.
 
@@ -254,7 +254,7 @@ Therefore, higher income does not necessarily mean a higher probability of purch
 
 ---
 
-### 🚲 2. Commute Distance
+###  2. Commute Distance
 
 Customers with a **0–1 mile commute** show strong bike purchasing behavior.
 
@@ -266,7 +266,7 @@ This may indicate that bikes are attractive for customers with short-distance co
 
 ---
 
-### 👥 3. Age Group
+###  3. Age Group
 
 The **Middle Age** category contains the largest number of customers in the displayed analysis.
 
@@ -274,13 +274,13 @@ The **Adolescent** group has a high purchase proportion, with **4 out of 5 custo
 
 ---
 
-### 🎓 4. Customer Segmentation
+###  4. Customer Segmentation
 
 The use of **Education, Region, and Marital Status slicers** allows the dashboard to segment customers and analyze purchasing behavior across different demographic groups.
 
 ---
 
-# 🧠 Skills Demonstrated
+#  Skills Demonstrated
 
 This project demonstrates practical skills in:
 
@@ -298,7 +298,7 @@ This project demonstrates practical skills in:
 
 ---
 
-# 🔄 Project Workflow
+#  Project Workflow
 
 ```text
 Raw Customer Data
@@ -320,7 +320,7 @@ Business Insights
 
 ---
 
-# 🚀 How to Use the Project
+#  How to Use the Project
 
 ### Step 1 — Download the Repository
 
@@ -368,7 +368,7 @@ and use the available **Slicers** to interactively filter the charts.
 
 ---
 
-# 📌 Project Files
+#  Project Files
 
 ```text
 Two-Wheeler-Sales-Project/
@@ -385,7 +385,7 @@ Two-Wheeler-Sales-Project/
 
 ---
 
-# 🔮 Future Improvements
+#  Future Improvements
 
 The project can be extended by adding:
 
@@ -401,7 +401,7 @@ The project can be extended by adding:
 
 ---
 
-# 📌 Conclusion
+#  Conclusion
 
 The **Two Wheeler Sales Analysis** project demonstrates how Microsoft Excel can be used to transform customer-level data into meaningful business insights.
 
